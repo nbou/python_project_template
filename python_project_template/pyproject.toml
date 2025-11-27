@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=64.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project_name_placeholder"
+description = "description_placeholder"
+version = "0.1.0"
+readme = "README.md"
+dependencies = ["PyYAML==6.0.1"]
